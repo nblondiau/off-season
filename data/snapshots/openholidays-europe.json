@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30",
-  "windowStart": "2026-11-01",
-  "windowEnd": "2028-11-30",
+  "generatedAt": "2026-12-07",
+  "windowStart": "2026-12-01",
+  "windowEnd": "2028-12-31",
   "countries": [
     {
       "countryCode": "AD",
@@ -129380,21 +129380,6 @@
   "publicHolidaysByCountry": {
     "AD": [
       {
-        "id": "223a7c99-6f2f-4906-931e-ecb29b317af6",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Saints' Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
-      {
         "id": "0e97ce0d-b679-4aa5-9c56-64dd92125c72",
         "startDate": "2026-12-08",
         "endDate": "2026-12-08",
@@ -129813,39 +129798,54 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
+      },
+      {
+        "id": "d6002d9b-ebdc-40ac-8d7e-ac2606be81ff",
+        "startDate": "2028-12-08",
+        "endDate": "2028-12-08",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Immaculate Conception"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "807cfca0-4dd6-42dc-9378-af09ae668885",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "cc3ff9df-2754-4d86-ae73-8c56f09fe174",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "St. Stephen's Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
       }
     ],
     "AL": [
-      {
-        "id": "77166fe3-a1ff-46a7-af42-13ebb75d7e72",
-        "startDate": "2026-11-30",
-        "endDate": "2026-11-30",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Flag and Independence Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
-      {
-        "id": "fb62715f-eacb-4873-b696-34594e6730e5",
-        "startDate": "2026-11-30",
-        "endDate": "2026-11-30",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Liberation Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
       {
         "id": "9bb6dbb8-c894-4669-b35e-22c6ae90d0d2",
         "startDate": "2026-12-08",
@@ -130325,24 +130325,39 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
-      }
-    ],
-    "AT": [
+      },
       {
-        "id": "7ac1b0bc-b055-4ab2-8475-bb7372df3209",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
+        "id": "ae5d815a-c41e-483c-b44d-fa0a60f0625e",
+        "startDate": "2028-12-08",
+        "endDate": "2028-12-08",
         "type": "Public",
         "name": [
           {
             "language": "EN",
-            "text": "All Saints' Day"
+            "text": "Youth Day"
           }
         ],
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
       },
+      {
+        "id": "222a9f5a-522b-48bc-a44e-9dd7c46cc5b1",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      }
+    ],
+    "AT": [
       {
         "id": "013361c4-75d8-44e8-87d6-557aa7cd789f",
         "startDate": "2026-12-08",
@@ -130732,39 +130747,54 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
+      },
+      {
+        "id": "6f02f473-7fcf-48ab-9376-a269786f0cb4",
+        "startDate": "2028-12-08",
+        "endDate": "2028-12-08",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Immaculate Conception"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "dd9e297f-57c5-4fb6-8d39-4b4a5c576a6d",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "02a3f49f-40d7-4317-a9d0-8de51e1ca344",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "St Stephen's Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
       }
     ],
     "BE": [
-      {
-        "id": "0fad0035-6b77-404a-953d-c66dac014483",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Saints Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
-      {
-        "id": "b1c5d2c0-edfb-4ec7-b81c-68b485497792",
-        "startDate": "2026-11-11",
-        "endDate": "2026-11-11",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Armistice Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
       {
         "id": "d90e5f53-bc92-4860-bdae-f7e75935848d",
         "startDate": "2026-12-25",
@@ -131119,6 +131149,21 @@
           {
             "language": "EN",
             "text": "Armistice Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "3aa6fbb5-acb7-4913-ac43-f983db4b886a",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
           }
         ],
         "regionalScope": "National",
@@ -131561,24 +131606,54 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
-      }
-    ],
-    "BY": [
+      },
       {
-        "id": "f3224269-33c3-4480-90b1-cf177bc384b3",
-        "startDate": "2026-11-07",
-        "endDate": "2026-11-07",
+        "id": "58615a09-84c5-4e99-bdd5-bbd24c428a5a",
+        "startDate": "2028-12-24",
+        "endDate": "2028-12-24",
         "type": "Public",
         "name": [
           {
             "language": "EN",
-            "text": "October Revolution Day"
+            "text": "Christmas Eve"
           }
         ],
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
       },
+      {
+        "id": "4bcc37f7-7888-4c0b-aa88-0daa9d10537e",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "601ca98d-3031-434f-a3cb-93034e19924d",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      }
+    ],
+    "BY": [
       {
         "id": "ec260b5a-47e8-4f3a-acce-cf8eb6297e50",
         "startDate": "2026-12-25",
@@ -131848,159 +131923,24 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
+      },
+      {
+        "id": "049e4287-9a6d-4817-b53c-5724af356949",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Catholic Christmas"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
       }
     ],
     "CH": [
-      {
-        "id": "0b931338-edf1-4ead-b60a-cc43cf322372",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Saints' Day"
-          }
-        ],
-        "regionalScope": "Regional",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "CH-SO-DE",
-            "shortName": "SO-DE"
-          },
-          {
-            "code": "CH-LU",
-            "shortName": "LU"
-          },
-          {
-            "code": "CH-AI",
-            "shortName": "AI"
-          },
-          {
-            "code": "CH-VS",
-            "shortName": "VS"
-          },
-          {
-            "code": "CH-SO-LB",
-            "shortName": "SO-LB"
-          },
-          {
-            "code": "CH-AG-ZZ",
-            "shortName": "AG-ZZ"
-          },
-          {
-            "code": "CH-SO-GA",
-            "shortName": "SO-GA"
-          },
-          {
-            "code": "CH-GR",
-            "shortName": "GR"
-          },
-          {
-            "code": "CH-SO-SO",
-            "shortName": "SO-SO"
-          },
-          {
-            "code": "CH-FR",
-            "shortName": "FR"
-          },
-          {
-            "code": "CH-SO-OL",
-            "shortName": "SO-OL"
-          },
-          {
-            "code": "CH-SZ",
-            "shortName": "SZ"
-          },
-          {
-            "code": "CH-NW",
-            "shortName": "NW"
-          },
-          {
-            "code": "CH-GL",
-            "shortName": "GL"
-          },
-          {
-            "code": "CH-AG-MU",
-            "shortName": "AG-MU"
-          },
-          {
-            "code": "CH-AG-RF",
-            "shortName": "AG-RF"
-          },
-          {
-            "code": "CH-ZG",
-            "shortName": "ZG"
-          },
-          {
-            "code": "CH-SO-WA",
-            "shortName": "SO-WA"
-          },
-          {
-            "code": "CH-OW",
-            "shortName": "OW"
-          },
-          {
-            "code": "CH-SO-TS",
-            "shortName": "SO-TS"
-          },
-          {
-            "code": "CH-AG-LA",
-            "shortName": "AG-LA"
-          },
-          {
-            "code": "CH-SO-TH",
-            "shortName": "SO-TH"
-          },
-          {
-            "code": "CH-SG",
-            "shortName": "SG"
-          },
-          {
-            "code": "CH-JU",
-            "shortName": "JU"
-          },
-          {
-            "code": "CH-UR",
-            "shortName": "UR"
-          },
-          {
-            "code": "CH-AG-BG",
-            "shortName": "AG-BG"
-          },
-          {
-            "code": "CH-SO-GG",
-            "shortName": "SO-GG"
-          },
-          {
-            "code": "CH-TI",
-            "shortName": "TI"
-          }
-        ]
-      },
-      {
-        "id": "1de13f6a-3ee7-4024-9e38-3989c5b6440e",
-        "startDate": "2026-11-11",
-        "endDate": "2026-11-11",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "St Martin's Day"
-          }
-        ],
-        "regionalScope": "Local",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "CH-SZ-SZ-SZ",
-            "shortName": "SZ-SZ-SZ"
-          }
-        ]
-      },
       {
         "id": "2de038b4-d591-4e14-be19-4bd8926f1f93",
         "startDate": "2026-12-08",
@@ -136302,24 +136242,291 @@
             "shortName": "SZ-SZ-SZ"
           }
         ]
-      }
-    ],
-    "CZ": [
+      },
       {
-        "id": "aef6f2c9-704b-4e99-891d-af611417ac0a",
-        "startDate": "2026-11-17",
-        "endDate": "2026-11-17",
+        "id": "9c3246d4-eb36-4328-91fa-8fa7e501f5bc",
+        "startDate": "2028-12-08",
+        "endDate": "2028-12-08",
         "type": "Public",
         "name": [
           {
             "language": "EN",
-            "text": "Day of Struggle for Freedom and Democracy"
+            "text": "Immaculate Conception"
           }
         ],
-        "regionalScope": "National",
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "CH-LU",
+            "shortName": "LU"
+          },
+          {
+            "code": "CH-AI",
+            "shortName": "AI"
+          },
+          {
+            "code": "CH-VS",
+            "shortName": "VS"
+          },
+          {
+            "code": "CH-AG-RF-OB",
+            "shortName": "AG-RF-OB"
+          },
+          {
+            "code": "CH-AG-RF-SU",
+            "shortName": "AG-RF-SU"
+          },
+          {
+            "code": "CH-AG-RF-ST",
+            "shortName": "AG-RF-ST"
+          },
+          {
+            "code": "CH-FR",
+            "shortName": "FR"
+          },
+          {
+            "code": "CH-SZ",
+            "shortName": "SZ"
+          },
+          {
+            "code": "CH-NW",
+            "shortName": "NW"
+          },
+          {
+            "code": "CH-AG-MU",
+            "shortName": "AG-MU"
+          },
+          {
+            "code": "CH-ZG",
+            "shortName": "ZG"
+          },
+          {
+            "code": "CH-AG-RF-WE",
+            "shortName": "AG-RF-WE"
+          },
+          {
+            "code": "CH-AG-RF-MU",
+            "shortName": "AG-RF-MU"
+          },
+          {
+            "code": "CH-OW",
+            "shortName": "OW"
+          },
+          {
+            "code": "CH-AG-LA",
+            "shortName": "AG-LA"
+          },
+          {
+            "code": "CH-UR",
+            "shortName": "UR"
+          },
+          {
+            "code": "CH-TI",
+            "shortName": "TI"
+          }
+        ]
+      },
+      {
+        "id": "bd228290-b8c7-42bb-bf99-20f523bb019d",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas"
+          }
+        ],
+        "regionalScope": "Regional",
         "temporalScope": "FullDay",
         "nationwide": true
       },
+      {
+        "id": "cfb7223e-1e5c-4b45-a57a-8b3005b605f3",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "St Stephen's Day"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "CH-LU",
+            "shortName": "LU"
+          },
+          {
+            "code": "CH-BL",
+            "shortName": "BL"
+          },
+          {
+            "code": "CH-VS",
+            "shortName": "VS"
+          },
+          {
+            "code": "CH-AG-RF-MA",
+            "shortName": "AG-RF-MA"
+          },
+          {
+            "code": "CH-AG-ZZ",
+            "shortName": "AG-ZZ"
+          },
+          {
+            "code": "CH-AG-LB",
+            "shortName": "AG-LB"
+          },
+          {
+            "code": "CH-AG-RF-WA",
+            "shortName": "AG-RF-WA"
+          },
+          {
+            "code": "CH-GR",
+            "shortName": "GR"
+          },
+          {
+            "code": "CH-SO",
+            "shortName": "SO"
+          },
+          {
+            "code": "CH-FR",
+            "shortName": "FR"
+          },
+          {
+            "code": "CH-SZ",
+            "shortName": "SZ"
+          },
+          {
+            "code": "CH-AG-ZF",
+            "shortName": "AG-ZF"
+          },
+          {
+            "code": "CH-AR",
+            "shortName": "AR"
+          },
+          {
+            "code": "CH-NW",
+            "shortName": "NW"
+          },
+          {
+            "code": "CH-GL",
+            "shortName": "GL"
+          },
+          {
+            "code": "CH-ZG",
+            "shortName": "ZG"
+          },
+          {
+            "code": "CH-SH",
+            "shortName": "SH"
+          },
+          {
+            "code": "CH-AG-RF-RF",
+            "shortName": "AG-RF-RF"
+          },
+          {
+            "code": "CH-OW",
+            "shortName": "OW"
+          },
+          {
+            "code": "CH-AG-AA",
+            "shortName": "AG-AA"
+          },
+          {
+            "code": "CH-AG-KU",
+            "shortName": "AG-KU"
+          },
+          {
+            "code": "CH-AG-BA",
+            "shortName": "AG-BA"
+          },
+          {
+            "code": "CH-AG-RF-KA",
+            "shortName": "AG-RF-KA"
+          },
+          {
+            "code": "CH-ZH",
+            "shortName": "ZH"
+          },
+          {
+            "code": "CH-AG-RF-MO",
+            "shortName": "AG-RF-MO"
+          },
+          {
+            "code": "CH-AG-RF-ZU",
+            "shortName": "AG-RF-ZU"
+          },
+          {
+            "code": "CH-SG",
+            "shortName": "SG"
+          },
+          {
+            "code": "CH-TG",
+            "shortName": "TG"
+          },
+          {
+            "code": "CH-BE",
+            "shortName": "BE"
+          },
+          {
+            "code": "CH-AG-RF-OL",
+            "shortName": "AG-RF-OL"
+          },
+          {
+            "code": "CH-UR",
+            "shortName": "UR"
+          },
+          {
+            "code": "CH-AG-BR",
+            "shortName": "AG-BR"
+          },
+          {
+            "code": "CH-AG-BG",
+            "shortName": "AG-BG"
+          },
+          {
+            "code": "CH-AG-RF-ZE",
+            "shortName": "AG-RF-ZE"
+          },
+          {
+            "code": "CH-BS",
+            "shortName": "BS"
+          },
+          {
+            "code": "CH-TI",
+            "shortName": "TI"
+          }
+        ]
+      },
+      {
+        "id": "310507e3-d142-462d-94d9-2ab22663ed54",
+        "startDate": "2028-12-31",
+        "endDate": "2028-12-31",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Restoration of the Republic"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "CH-GE",
+            "shortName": "GE"
+          }
+        ]
+      }
+    ],
+    "CZ": [
       {
         "id": "14871b68-af2f-4b02-9f19-7ac689cf1497",
         "startDate": "2026-12-24",
@@ -136739,67 +136946,54 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
+      },
+      {
+        "id": "c8fa484c-3af5-4959-985c-38979c8fecaa",
+        "startDate": "2028-12-24",
+        "endDate": "2028-12-24",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Eve"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "0f3ee367-17fd-4111-90d0-07834ed02f80",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "f28bf7eb-90ae-43f7-8f60-db7193118b8a",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Second Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
       }
     ],
     "DE": [
-      {
-        "id": "c359d742-f458-4962-8bf1-44e5d504f6d0",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Saints' Day"
-          }
-        ],
-        "regionalScope": "Regional",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "DE-SL",
-            "shortName": "SL"
-          },
-          {
-            "code": "DE-NW",
-            "shortName": "NW"
-          },
-          {
-            "code": "DE-BW",
-            "shortName": "BW"
-          },
-          {
-            "code": "DE-RP",
-            "shortName": "RP"
-          },
-          {
-            "code": "DE-BY",
-            "shortName": "BY"
-          }
-        ]
-      },
-      {
-        "id": "f9f93b55-9717-4230-b0b3-7656cc63d6b9",
-        "startDate": "2026-11-18",
-        "endDate": "2026-11-18",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Repentance Day"
-          }
-        ],
-        "regionalScope": "Regional",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "DE-SN",
-            "shortName": "SN"
-          }
-        ]
-      },
       {
         "id": "b37c8536-925e-455c-9e61-8e2b984a74d1",
         "startDate": "2026-12-25",
@@ -137723,6 +137917,36 @@
             "shortName": "SN"
           }
         ]
+      },
+      {
+        "id": "c11af431-b691-4717-af80-4a3cf954f112",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "b03399a3-02cb-444c-a662-bdd176bf5263",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "2nd Day of Christmas"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": true
       }
     ],
     "EE": [
@@ -138085,18 +138309,16 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
-      }
-    ],
-    "ES": [
+      },
       {
-        "id": "434cddcd-af59-435f-8183-f271c47f0b45",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
+        "id": "71dd2225-023e-4fcd-b505-97cddf7dc3cb",
+        "startDate": "2028-12-24",
+        "endDate": "2028-12-24",
         "type": "Public",
         "name": [
           {
             "language": "EN",
-            "text": "All Saints' Day"
+            "text": "Christmas Eve"
           }
         ],
         "regionalScope": "National",
@@ -138104,42 +138326,37 @@
         "nationwide": true
       },
       {
-        "id": "a655fa39-ad84-4cd5-8e91-13facc760973",
-        "startDate": "2026-11-02",
-        "endDate": "2026-11-02",
+        "id": "d3f550fc-7566-4909-9b07-3baac88874cd",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
         "type": "Public",
         "name": [
           {
             "language": "EN",
-            "text": "Monday following All Saints' Day"
+            "text": "Christmas Day"
           }
         ],
-        "regionalScope": "Regional",
+        "regionalScope": "National",
         "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "ES-AR",
-            "shortName": "AR"
-          },
-          {
-            "code": "ES-CN",
-            "shortName": "CN"
-          },
-          {
-            "code": "ES-CM",
-            "shortName": "CM"
-          },
-          {
-            "code": "ES-NC",
-            "shortName": "NC"
-          },
-          {
-            "code": "ES-MD",
-            "shortName": "MD"
-          }
-        ]
+        "nationwide": true
       },
+      {
+        "id": "3784cc42-8406-46c6-a604-1b90b9a87b00",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Boxing Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      }
+    ],
+    "ES": [
       {
         "id": "34162188-f645-4db6-9bb6-0c68430fa615",
         "startDate": "2026-12-03",
@@ -138274,36 +138491,6 @@
       }
     ],
     "FR": [
-      {
-        "id": "4671b54a-31a7-4f37-a77c-6ce7eae1aa5c",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Saints Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
-      {
-        "id": "93a82153-d7ba-4be1-818f-a97996aa27ef",
-        "startDate": "2026-11-11",
-        "endDate": "2026-11-11",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Armistice Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
       {
         "id": "07cb6c6f-9202-42d3-9e9f-bc34a1e1e3c5",
         "startDate": "2026-12-20",
@@ -139009,39 +139196,74 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
+      },
+      {
+        "id": "55f207d6-7e28-45e3-8b23-3caba5ca568e",
+        "startDate": "2028-12-20",
+        "endDate": "2028-12-20",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Abolition of slavery"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "FR-RU",
+            "shortName": "RU"
+          }
+        ]
+      },
+      {
+        "id": "0b141385-58e9-4f46-a68e-ea1c4e23b343",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "0cdf0d97-514b-4171-bc71-b126a9106332",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "2nd day of Christmas"
+          }
+        ],
+        "regionalScope": "Local",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "FR-GE-BR",
+            "shortName": "GE-BR"
+          },
+          {
+            "code": "FR-GE-HR",
+            "shortName": "GE-HR"
+          },
+          {
+            "code": "FR-GE-MO",
+            "shortName": "GE-MO"
+          }
+        ]
       }
     ],
     "HR": [
-      {
-        "id": "4dca24c6-cc58-412d-9a33-d643f0e6cdce",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Saints' Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
-      {
-        "id": "e7e681c3-77f8-42f3-8e47-1ce63e3d7e36",
-        "startDate": "2026-11-18",
-        "endDate": "2026-11-18",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Remembrance Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
       {
         "id": "9130bfc1-745d-4555-9cad-a23de9261c25",
         "startDate": "2026-12-25",
@@ -139431,24 +139653,39 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
-      }
-    ],
-    "HU": [
+      },
       {
-        "id": "a14c99df-7d7d-42d3-9e3a-9dbf27c8ad7b",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
+        "id": "8d1aaf1e-61a8-4e5c-8f2e-d5a0be6d28f3",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
         "type": "Public",
         "name": [
           {
             "language": "EN",
-            "text": "All Saints' Day"
+            "text": "Christmas"
           }
         ],
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
       },
+      {
+        "id": "20a9afcd-9591-4e1a-b448-91b41f5d00ff",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      }
+    ],
+    "HU": [
       {
         "id": "366252b4-573a-42ab-9b2d-c279c1916bc6",
         "startDate": "2026-12-25",
@@ -139778,6 +140015,36 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
+      },
+      {
+        "id": "cb9e4c8a-b0a9-418e-b88e-9d5d921a646f",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "2d898d50-0f21-4ac1-9d74-82b3a0b9b41e",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Second Day of Christmas"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
       }
     ],
     "IE": [
@@ -140080,18 +140347,16 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
-      }
-    ],
-    "IT": [
+      },
       {
-        "id": "a018e103-9ab6-4b0f-a512-765eb7040119",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
+        "id": "abab0c58-b0d7-4fe1-8391-7ef0975bf0cc",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
         "type": "Public",
         "name": [
           {
             "language": "EN",
-            "text": "All Saints' Day"
+            "text": "Christmas Day"
           }
         ],
         "regionalScope": "National",
@@ -140099,26 +140364,22 @@
         "nationwide": true
       },
       {
-        "id": "0b5fc07e-1372-4ac9-b3fc-b3523507598b",
-        "startDate": "2026-11-03",
-        "endDate": "2026-11-03",
+        "id": "e34c8417-7bba-4152-b6e8-a186b5cf9d99",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
         "type": "Public",
         "name": [
           {
             "language": "EN",
-            "text": "St. Justus"
+            "text": "St. Stephen's Day"
           }
         ],
-        "regionalScope": "Local",
+        "regionalScope": "National",
         "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "IT-FV-TS",
-            "shortName": "FV-TS"
-          }
-        ]
-      },
+        "nationwide": true
+      }
+    ],
+    "IT": [
       {
         "id": "1fd2a591-de2a-429d-900c-ce2ab17a32ba",
         "startDate": "2026-12-06",
@@ -140968,24 +141229,96 @@
             "shortName": "FV-TS"
           }
         ]
-      }
-    ],
-    "LI": [
+      },
       {
-        "id": "d8cebc57-5464-4673-991d-e5997610f864",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
+        "id": "1a4cc761-da69-41ce-a373-3748324b0b70",
+        "startDate": "2028-12-06",
+        "endDate": "2028-12-06",
         "type": "Public",
         "name": [
           {
             "language": "EN",
-            "text": "All Saints' Day"
+            "text": "St. Nicholas"
+          }
+        ],
+        "regionalScope": "Local",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "IT-PU-BA",
+            "shortName": "PU-BA"
+          }
+        ]
+      },
+      {
+        "id": "7067cf13-f0d7-4ad9-93ba-f5acd587a26d",
+        "startDate": "2028-12-07",
+        "endDate": "2028-12-07",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "St. Ambrose"
+          }
+        ],
+        "regionalScope": "Local",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "IT-LO-MI",
+            "shortName": "LO-MI"
+          }
+        ]
+      },
+      {
+        "id": "69473c9e-3029-4046-904a-ef36dd06dabd",
+        "startDate": "2028-12-08",
+        "endDate": "2028-12-08",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Immaculate Conception"
           }
         ],
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
       },
+      {
+        "id": "174618be-0d02-4154-bc02-3a6e9d387767",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "1c480275-66b1-4376-801c-8241bb4a9235",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "St. Stephen's Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      }
+    ],
+    "LI": [
       {
         "id": "0a0f5e22-9dc3-4b6d-867b-0a4ebee3a70e",
         "startDate": "2026-12-08",
@@ -141375,39 +141708,54 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
+      },
+      {
+        "id": "5c2c07e9-0050-42bd-9556-b6822dfec0e6",
+        "startDate": "2028-12-08",
+        "endDate": "2028-12-08",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Immaculate Conception"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "fab316a5-f1e8-4864-b2c8-510ab9e304ff",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "eca3ca27-08df-453e-b48a-05de870b56f2",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "St. Stephen's Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
       }
     ],
     "LT": [
-      {
-        "id": "e951f294-48c3-47b9-aff8-2ab14def3f7d",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Saints' Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
-      {
-        "id": "f2ec70ce-0d85-43ac-9540-ef7527231e98",
-        "startDate": "2026-11-02",
-        "endDate": "2026-11-02",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Souls' Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
       {
         "id": "2ea64763-dbbc-4c08-b996-5a298c49f97a",
         "startDate": "2026-12-24",
@@ -141827,24 +142175,54 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
-      }
-    ],
-    "LU": [
+      },
       {
-        "id": "d4a773f9-fe64-4df4-a07a-af59860ee1b4",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
+        "id": "ab41e879-dbc4-4520-84f9-573391615fcd",
+        "startDate": "2028-12-24",
+        "endDate": "2028-12-24",
         "type": "Public",
         "name": [
           {
             "language": "EN",
-            "text": "All Saints"
+            "text": "Christmas Eve"
           }
         ],
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
       },
+      {
+        "id": "7b049cf2-7f8e-4a36-8bf1-6dfae388e5ba",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "93b15400-6e4a-4919-a66f-e84733554968",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "2nd Day of Christmas"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      }
+    ],
+    "LU": [
       {
         "id": "a3ed09af-36d2-4466-9049-413d49b7e0ea",
         "startDate": "2026-12-25",
@@ -142204,24 +142582,39 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
-      }
-    ],
-    "LV": [
+      },
       {
-        "id": "4e54e238-9d59-4efd-991d-65f56d0453c4",
-        "startDate": "2026-11-18",
-        "endDate": "2026-11-18",
+        "id": "f96bf92f-0504-4280-b616-f087c8888b9d",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
         "type": "Public",
         "name": [
           {
             "language": "EN",
-            "text": "Day of the Proclamation of the Republic of Latvia"
+            "text": "Christmas Day"
           }
         ],
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
       },
+      {
+        "id": "136c04d4-c30c-4753-85ef-b1d940a05a3e",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Boxing Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      }
+    ],
+    "LV": [
       {
         "id": "889bee78-cf36-4091-994c-b8fbce982a89",
         "startDate": "2026-12-24",
@@ -142671,39 +143064,69 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
+      },
+      {
+        "id": "cd6f08db-cb60-4fe2-95e6-57b7833b55b7",
+        "startDate": "2028-12-24",
+        "endDate": "2028-12-24",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Eve"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "78d807ec-88c3-44d6-a4ea-41bfe0ed3b80",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "ce9bbc06-3b4c-4daa-8d34-21f1026dc61e",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "2nd Day of Christmas"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "7781b08d-c57c-4698-be8d-2ff65eaef982",
+        "startDate": "2028-12-31",
+        "endDate": "2028-12-31",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "New Year's Eve"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
       }
     ],
     "MC": [
-      {
-        "id": "be9cd20c-cf35-4944-bab7-47a29102f7a9",
-        "startDate": "2026-11-02",
-        "endDate": "2026-11-02",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Saints' Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
-      {
-        "id": "c57339b9-6995-44fc-b5bb-e0a8767f962a",
-        "startDate": "2026-11-19",
-        "endDate": "2026-11-19",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Prince's Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
       {
         "id": "05d37105-166d-4809-a3ea-f7c9fb6c448e",
         "startDate": "2026-12-08",
@@ -143058,6 +143481,36 @@
           {
             "language": "EN",
             "text": "Prince's Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "4cf594d1-82c5-49c7-99c9-aac257aebd92",
+        "startDate": "2028-12-08",
+        "endDate": "2028-12-08",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Immaculate Conception's Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "e05e87dc-b024-4f6b-bf8e-9f4afaa59028",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
           }
         ],
         "regionalScope": "National",
@@ -143450,6 +143903,21 @@
           {
             "language": "EN",
             "text": "National Language Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "ebdb9007-6d95-4828-ba9f-6b065ad2013b",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Birth of Jesus Christ (Christmas in a new style)"
           }
         ],
         "regionalScope": "National",
@@ -143877,6 +144345,51 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
+      },
+      {
+        "id": "9cb5d1bc-e383-47fd-9746-cd65e9821bda",
+        "startDate": "2028-12-08",
+        "endDate": "2028-12-08",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "​Feast of the Immaculate Conception"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "9e6c5f59-f070-4ff7-8597-fbd8e5213c69",
+        "startDate": "2028-12-13",
+        "endDate": "2028-12-13",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "​​​Republic Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "9e2c64f8-4452-4b93-911d-fe39fc86b697",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "​​​​Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
       }
     ],
     "NL": [
@@ -144209,39 +144722,39 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
+      },
+      {
+        "id": "f5e6ab91-0dbd-4b77-b01e-10ab0ca23a30",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "cc01cce8-88ba-47cb-8c07-18f8172c624a",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Boxing Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
       }
     ],
     "PL": [
-      {
-        "id": "0e65fa49-ca82-43ee-bd44-9b8cfedf8ec0",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Saints' Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
-      {
-        "id": "1f9568e1-1f9a-4aec-8dd3-f5be6155031b",
-        "startDate": "2026-11-11",
-        "endDate": "2026-11-11",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Independence Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
       {
         "id": "156364f1-7ef4-4894-8e38-1be6a1805865",
         "startDate": "2026-12-24",
@@ -144661,18 +145174,16 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
-      }
-    ],
-    "PT": [
+      },
       {
-        "id": "94af43a6-3d3a-46bf-9442-07b2069bb5cf",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
+        "id": "2b1ee6de-fc44-488a-a948-4bf84616ad5a",
+        "startDate": "2028-12-24",
+        "endDate": "2028-12-24",
         "type": "Public",
         "name": [
           {
             "language": "EN",
-            "text": "All Saints' Day"
+            "text": "Christmas Eve"
           }
         ],
         "regionalScope": "National",
@@ -144680,188 +145191,37 @@
         "nationwide": true
       },
       {
-        "id": "2cc608a9-ba80-4383-a8f6-ffa1cb5d834a",
-        "startDate": "2026-11-06",
-        "endDate": "2026-11-06",
-        "type": "Optional",
+        "id": "245e462f-bc1d-4328-b8cb-faf502dba8fe",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
         "name": [
           {
             "language": "EN",
-            "text": "Municipal holiday"
+            "text": "Christmas Day"
           }
         ],
-        "regionalScope": "Local",
+        "regionalScope": "National",
         "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "PT-PO-PF",
-            "shortName": "PO-PF"
-          },
-          {
-            "code": "PT-VR-BO",
-            "shortName": "VR-BO"
-          },
-          {
-            "code": "PT-VR-VA",
-            "shortName": "VR-VA"
-          },
-          {
-            "code": "PT-SA-RM",
-            "shortName": "SA-RM"
-          }
-        ]
+        "nationwide": true
       },
       {
-        "id": "7a9d4ec9-6082-463c-8356-6c8aa7cc320f",
-        "startDate": "2026-11-11",
-        "endDate": "2026-11-11",
-        "type": "Optional",
+        "id": "0c7cf6f5-de8f-4fc7-b99e-1764ae578808",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
         "name": [
           {
             "language": "EN",
-            "text": "St Martin's Day"
+            "text": "2nd Day of Christmas"
           }
         ],
-        "regionalScope": "Local",
+        "regionalScope": "National",
         "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "PT-PO-TR",
-            "shortName": "PO-TR"
-          },
-          {
-            "code": "PT-LI-TV",
-            "shortName": "LI-TV"
-          },
-          {
-            "code": "PT-PO-PE",
-            "shortName": "PO-PE"
-          },
-          {
-            "code": "PT-LE-PB",
-            "shortName": "LE-PB"
-          },
-          {
-            "code": "PT-GU-ME",
-            "shortName": "GU-ME"
-          },
-          {
-            "code": "PT-VR-AL",
-            "shortName": "VR-AL"
-          }
-        ]
-      },
-      {
-        "id": "90458496-fd2b-4222-a143-04e192a23b22",
-        "startDate": "2026-11-19",
-        "endDate": "2026-11-19",
-        "type": "Optional",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Municipal holiday"
-          }
-        ],
-        "regionalScope": "Local",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "PT-LI-OD",
-            "shortName": "LI-OD"
-          }
-        ]
-      },
-      {
-        "id": "9b43fd97-ce4f-43db-b9a0-fd431fc7fb28",
-        "startDate": "2026-11-23",
-        "endDate": "2026-11-23",
-        "type": "Optional",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Municipal holiday"
-          }
-        ],
-        "regionalScope": "Local",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "PT-PA-GA",
-            "shortName": "PA-GA"
-          }
-        ]
-      },
-      {
-        "id": "c7ca0bb0-4c12-4bdc-9de1-6b841e532d38",
-        "startDate": "2026-11-24",
-        "endDate": "2026-11-24",
-        "type": "Optional",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Municipal holiday"
-          }
-        ],
-        "regionalScope": "Local",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "PT-SA-EN",
-            "shortName": "SA-EN"
-          },
-          {
-            "code": "PT-SE-SI",
-            "shortName": "SE-SI"
-          }
-        ]
-      },
-      {
-        "id": "6ff702bb-a62a-4754-9b7f-ea1fda4f24bd",
-        "startDate": "2026-11-27",
-        "endDate": "2026-11-27",
-        "type": "Optional",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Municipal holiday"
-          }
-        ],
-        "regionalScope": "Local",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "PT-GU-GU",
-            "shortName": "GU-GU"
-          }
-        ]
-      },
-      {
-        "id": "08bfd39e-76d8-47fd-9352-ae30ea3bf8d8",
-        "startDate": "2026-11-30",
-        "endDate": "2026-11-30",
-        "type": "Optional",
-        "name": [
-          {
-            "language": "EN",
-            "text": "St Andrew's Day"
-          }
-        ],
-        "regionalScope": "Local",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "PT-VR-MF",
-            "shortName": "VR-MF"
-          }
-        ]
-      },
+        "nationwide": true
+      }
+    ],
+    "PT": [
       {
         "id": "5e5d815d-bfec-4b19-9263-25dd8a5a1cf3",
         "startDate": "2026-12-01",
@@ -152596,24 +152956,96 @@
             "shortName": "VR-MF"
           }
         ]
-      }
-    ],
-    "RO": [
+      },
       {
-        "id": "57ee4510-be69-4dfa-b98a-f84de4ce1077",
-        "startDate": "2026-11-30",
-        "endDate": "2026-11-30",
+        "id": "2692d716-bd0e-485c-bb3b-0b3b2df88ce8",
+        "startDate": "2028-12-01",
+        "endDate": "2028-12-01",
         "type": "Public",
         "name": [
           {
             "language": "EN",
-            "text": "Saint Andrew's Day"
+            "text": "Independence Day"
           }
         ],
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
       },
+      {
+        "id": "8ad44935-7776-4292-8818-720a9599c047",
+        "startDate": "2028-12-08",
+        "endDate": "2028-12-08",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Immaculate Conception Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "3117de74-b852-420c-be57-48cdfa46c832",
+        "startDate": "2028-12-11",
+        "endDate": "2028-12-11",
+        "type": "Optional",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Municipal holiday"
+          }
+        ],
+        "regionalScope": "Local",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "PT-FA-PO",
+            "shortName": "FA-PO"
+          }
+        ]
+      },
+      {
+        "id": "4f50e5b0-c057-4ef7-8eb8-7094c5ba7c93",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "c0a0e24d-598f-4af7-9eeb-7454900c9c99",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Boxing Day"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "PT-MA",
+            "shortName": "MA"
+          }
+        ]
+      }
+    ],
+    "RO": [
       {
         "id": "a19f090d-a58b-4b9e-95f3-81842cbb4e03",
         "startDate": "2026-12-01",
@@ -153093,24 +153525,54 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
-      }
-    ],
-    "RS": [
+      },
       {
-        "id": "159d625c-0e52-41b7-9c5b-92632fe9fa8d",
-        "startDate": "2026-11-11",
-        "endDate": "2026-11-11",
+        "id": "6a55f14f-3bd3-4cfa-8c02-0d0f95a9ed4f",
+        "startDate": "2028-12-01",
+        "endDate": "2028-12-01",
         "type": "Public",
         "name": [
           {
             "language": "EN",
-            "text": "Armistice Day"
+            "text": "National Day of Romania"
           }
         ],
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
       },
+      {
+        "id": "274e4519-46e5-471a-982f-3124cee56d89",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "First Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "0b83a9c0-668e-4845-8ff6-46baa0a065f9",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Second Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      }
+    ],
+    "RS": [
       {
         "id": "82332607-02a6-415a-832c-4776422718b4",
         "startDate": "2027-01-01",
@@ -153772,24 +154234,39 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
-      }
-    ],
-    "SI": [
+      },
       {
-        "id": "d0f7fc7c-0570-4850-b88a-2fd8804bab97",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
+        "id": "102283b9-0956-40f4-83ff-e065eb3538c9",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
         "type": "Public",
         "name": [
           {
             "language": "EN",
-            "text": "Day of Remembrance for the Dead"
+            "text": "Christmas Day"
           }
         ],
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
       },
+      {
+        "id": "617dd41c-5602-426d-9b8f-74e6a43f3a20",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Boxing Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      }
+    ],
+    "SI": [
       {
         "id": "5d5362dc-9b39-4536-aaf4-b56702bee2d8",
         "startDate": "2026-12-25",
@@ -154209,39 +154686,39 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
+      },
+      {
+        "id": "491a97db-6035-40b2-9c18-da2509822182",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "1b71d053-b6b6-4365-b32f-6abaf71ba7a3",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Independence and Unity Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
       }
     ],
     "SK": [
-      {
-        "id": "e4f69c6d-ab1c-4e5a-a78b-c560dea17136",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Saints’ Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
-      {
-        "id": "4159b433-317f-444f-bf9c-37880e73ce0d",
-        "startDate": "2026-11-17",
-        "endDate": "2026-11-17",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Day of Struggle for Freedom and Democracy"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
       {
         "id": "888fae9f-7ac0-4b23-9ea3-f35510a6ffbe",
         "startDate": "2026-12-24",
@@ -154661,39 +155138,54 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
+      },
+      {
+        "id": "8e8e5944-de21-43cf-9493-8c208456db0e",
+        "startDate": "2028-12-24",
+        "endDate": "2028-12-24",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Eve"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "b59d63f6-d2cd-4ebe-80c9-d0acc2a93aaa",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "a6b73cf5-f4fe-4bc9-8803-aeebbd48afd6",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Second Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
       }
     ],
     "SM": [
-      {
-        "id": "e09ed457-bb66-4ff7-b18e-e54a4d43f0a0",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Saints' Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
-      {
-        "id": "e0ae28f6-0189-4cc2-9715-60e64d9bf8c9",
-        "startDate": "2026-11-02",
-        "endDate": "2026-11-02",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Souls' Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
       {
         "id": "9df64dea-03a9-40d9-9afa-6bcf82c6d1e6",
         "startDate": "2026-12-08",
@@ -155233,39 +155725,54 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
+      },
+      {
+        "id": "3d7f4b53-d5a1-47f3-b6ab-74553a2099bc",
+        "startDate": "2028-12-08",
+        "endDate": "2028-12-08",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Immaculate Conception"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "87c936b4-5e22-4003-a3ee-ea71a80daff5",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "108adb2f-d622-4cc3-97bf-02ef0a17ec0f",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Saint Stephen’s Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
       }
     ],
     "VA": [
-      {
-        "id": "c2c836ed-e5a4-4ef7-b864-213f7b0e0dca",
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Saints’ Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
-      {
-        "id": "73cf0cca-df81-4cbc-be0d-c87c7841bd83",
-        "startDate": "2026-11-02",
-        "endDate": "2026-11-02",
-        "type": "Public",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Souls’ Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
       {
         "id": "639d2bef-dc7b-4aba-ab57-3b2a2e116cd8",
         "startDate": "2026-12-08",
@@ -156045,6 +156552,96 @@
         "regionalScope": "National",
         "temporalScope": "FullDay",
         "nationwide": true
+      },
+      {
+        "id": "cf74ebcd-d271-45b9-9bfa-a9530e271fe9",
+        "startDate": "2028-12-08",
+        "endDate": "2028-12-08",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Immaculate Conception"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "3ae8140e-ac38-462c-be6a-0fccb3bc34e7",
+        "startDate": "2028-12-24",
+        "endDate": "2028-12-24",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Eve"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "857f1c9f-b2fc-40b4-8f3b-f0e481dd7075",
+        "startDate": "2028-12-25",
+        "endDate": "2028-12-25",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "aa344950-d562-403c-a333-fc2a8c4eeb11",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "New Year's Eve"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "b6a4fce4-5887-4d69-bd97-29f6fd5f653f",
+        "startDate": "2028-12-26",
+        "endDate": "2028-12-26",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Saint Stephen's Day"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+      },
+      {
+        "id": "4b68cd91-cd49-49af-ac02-b9ba24802199",
+        "startDate": "2028-12-27",
+        "endDate": "2028-12-27",
+        "type": "Public",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Saint John the Evangelist"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
       }
     ]
   },
@@ -156128,21 +156725,6 @@
     ],
     "AL": [],
     "AT": [
-      {
-        "id": "36ab14ad-27be-45f6-9f5e-ec47a76b04f6",
-        "startDate": "2026-11-02",
-        "endDate": "2026-11-02",
-        "type": "School",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Souls' Day"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
       {
         "id": "38c3ddb0-251c-499e-b75a-aaeee7658080",
         "startDate": "2026-12-24",
@@ -156845,51 +157427,24 @@
             "shortName": "WI"
           }
         ]
+      },
+      {
+        "id": "501a386e-8d7f-4a8e-bcb6-703feae11478",
+        "startDate": "2028-12-24",
+        "endDate": "2029-01-06",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Holidays"
+          }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
       }
     ],
     "BE": [
-      {
-        "id": "7da2bda5-00b0-4204-a264-98d85bf8cd97",
-        "startDate": "2026-10-19",
-        "endDate": "2026-11-01",
-        "type": "School",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Saints Holidays"
-          }
-        ],
-        "regionalScope": "Regional",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "groups": [
-          {
-            "code": "BE-FR",
-            "shortName": "FR"
-          }
-        ]
-      },
-      {
-        "id": "b09d0c83-0cba-4f60-81db-e93ca7254ab7",
-        "startDate": "2026-11-02",
-        "endDate": "2026-11-08",
-        "type": "School",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Saints Holidays"
-          }
-        ],
-        "regionalScope": "Regional",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "groups": [
-          {
-            "code": "BE-NL",
-            "shortName": "NL"
-          }
-        ]
-      },
       {
         "id": "4f04cd58-75c6-48b9-a478-cd69cfe70471",
         "startDate": "2026-12-21",
@@ -157183,59 +157738,32 @@
             "shortName": "NL"
           }
         ]
+      },
+      {
+        "id": "16294ec1-0553-4bd9-ab1a-32cc8b43ade7",
+        "startDate": "2028-12-25",
+        "endDate": "2029-01-07",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Winter Holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "groups": [
+          {
+            "code": "BE-NL",
+            "shortName": "NL"
+          }
+        ]
       }
     ],
     "BG": [],
     "BY": [],
     "CH": [
-      {
-        "id": "531c5aac-8a8a-4626-ab1a-a621c2c1d4c7",
-        "startDate": "2026-10-31",
-        "endDate": "2026-11-08",
-        "type": "School",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Autumn"
-          }
-        ],
-        "regionalScope": "Regional",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "CH-TI",
-            "shortName": "TI"
-          }
-        ]
-      },
-      {
-        "id": "5c000dfd-ba7f-4966-ba88-1c9379ffd35e",
-        "startDate": "2026-10-31",
-        "endDate": "2026-11-08",
-        "type": "School",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Autumn holidays"
-          }
-        ],
-        "regionalScope": "Regional",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "CH-GR-MS",
-            "shortName": "GR-MS"
-          }
-        ],
-        "groups": [
-          {
-            "code": "CH-GR-VS",
-            "shortName": "GR-VS"
-          }
-        ]
-      },
       {
         "id": "1c7a0d5c-f7c4-4060-8466-78df2daac6a5",
         "startDate": "2026-12-19",
@@ -161531,6 +162059,247 @@
             "shortName": "GE"
           }
         ]
+      },
+      {
+        "id": "0ec58e5e-c1dc-4e66-a7f0-f5c4ffde6bde",
+        "startDate": "2028-12-23",
+        "endDate": "2029-01-07",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "CH-BL",
+            "shortName": "BL"
+          }
+        ]
+      },
+      {
+        "id": "97a99f97-e93b-49bf-a31c-9f5404b6f23f",
+        "startDate": "2028-12-23",
+        "endDate": "2029-01-07",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "CH-GR-ML",
+            "shortName": "GR-ML"
+          },
+          {
+            "code": "CH-GR-EB",
+            "shortName": "GR-EB"
+          },
+          {
+            "code": "CH-GR-LQ",
+            "shortName": "GR-LQ"
+          },
+          {
+            "code": "CH-GR-SS",
+            "shortName": "GR-SS"
+          },
+          {
+            "code": "CH-GR-AB",
+            "shortName": "GR-AB"
+          },
+          {
+            "code": "CH-GR-BN",
+            "shortName": "GR-BN"
+          },
+          {
+            "code": "CH-GR-IB",
+            "shortName": "GR-IB"
+          },
+          {
+            "code": "CH-GR-PS",
+            "shortName": "GR-PS"
+          },
+          {
+            "code": "CH-GR-VM",
+            "shortName": "GR-VM"
+          },
+          {
+            "code": "CH-GR-PD",
+            "shortName": "GR-PD"
+          }
+        ],
+        "groups": [
+          {
+            "code": "CH-GR-VS",
+            "shortName": "GR-VS"
+          }
+        ]
+      },
+      {
+        "id": "9db7541a-7c91-4723-8c94-4115a7e95589",
+        "startDate": "2028-12-23",
+        "endDate": "2029-01-07",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "CH-BS",
+            "shortName": "BS"
+          }
+        ]
+      },
+      {
+        "id": "bb8df82c-12e0-4a8f-81e8-a1dd1d46db89",
+        "startDate": "2028-12-23",
+        "endDate": "2029-01-07",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Winter holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "CH-ZG",
+            "shortName": "ZG"
+          }
+        ]
+      },
+      {
+        "id": "06910ff2-e612-4cf6-aff4-e21d681baec0",
+        "startDate": "2028-12-24",
+        "endDate": "2029-01-07",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "CH-SG",
+            "shortName": "SG"
+          }
+        ]
+      },
+      {
+        "id": "5f0c423b-df30-4514-922b-ad43e8900650",
+        "startDate": "2028-12-25",
+        "endDate": "2029-01-05",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "CH-SO",
+            "shortName": "SO"
+          }
+        ],
+        "groups": [
+          {
+            "code": "CH-SO-BS",
+            "shortName": "SO-BS"
+          },
+          {
+            "code": "CH-SO-MS",
+            "shortName": "SO-MS"
+          }
+        ]
+      },
+      {
+        "id": "600d544b-968c-49ff-be5e-e306f38f078a",
+        "startDate": "2028-12-25",
+        "endDate": "2029-01-06",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "CH-ZH",
+            "shortName": "ZH"
+          }
+        ]
+      },
+      {
+        "id": "e7988757-a000-4896-927e-c99f2e8f2c83",
+        "startDate": "2028-12-25",
+        "endDate": "2029-01-05",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas and New Year holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "CH-GE",
+            "shortName": "GE"
+          }
+        ]
+      },
+      {
+        "id": "84a859f1-2db0-4187-9025-fef1fa75c4d3",
+        "startDate": "2028-12-27",
+        "endDate": "2029-01-05",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Winter holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "CH-AG",
+            "shortName": "AG"
+          }
+        ]
       }
     ],
     "CZ": [
@@ -162591,110 +163360,6 @@
       }
     ],
     "DE": [
-      {
-        "id": "b5045dcf-6618-41e7-b649-c3d6d135a611",
-        "startDate": "2026-11-02",
-        "endDate": "2026-11-06",
-        "type": "School",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Autumn Holidays"
-          }
-        ],
-        "regionalScope": "Regional",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "DE-BY",
-            "shortName": "BY"
-          }
-        ]
-      },
-      {
-        "id": "76149977-58f0-455c-b74a-89937a90c200",
-        "startDate": "2026-11-18",
-        "endDate": "2026-11-18",
-        "type": "School",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Repentance Day"
-          }
-        ],
-        "regionalScope": "Regional",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "DE-BY",
-            "shortName": "BY"
-          }
-        ]
-      },
-      {
-        "id": "45efb86d-5b0b-4f35-8684-a787a04043cb",
-        "startDate": "2026-11-26",
-        "endDate": "2026-11-26",
-        "type": "School",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Additional holiday"
-          }
-        ],
-        "regionalScope": "Regional",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "DE-MV",
-            "shortName": "MV"
-          }
-        ],
-        "groups": [
-          {
-            "code": "DE-MV-ABS",
-            "shortName": "MV-ABS"
-          },
-          {
-            "code": "DE-MV-BBS",
-            "shortName": "MV-BBS"
-          }
-        ]
-      },
-      {
-        "id": "76af2a1e-ee5d-4e1e-b8e3-64034b07bc95",
-        "startDate": "2026-11-27",
-        "endDate": "2026-11-27",
-        "type": "School",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Additional holiday"
-          }
-        ],
-        "regionalScope": "Regional",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "DE-MV",
-            "shortName": "MV"
-          }
-        ],
-        "groups": [
-          {
-            "code": "DE-MV-ABS",
-            "shortName": "MV-ABS"
-          },
-          {
-            "code": "DE-MV-BBS",
-            "shortName": "MV-BBS"
-          }
-        ]
-      },
       {
         "id": "3025300f-9738-4eb8-942f-61874d2d4030",
         "startDate": "2026-12-19",
@@ -167455,24 +168120,378 @@
             "shortName": "BY"
           }
         ]
-      }
-    ],
-    "EE": [
+      },
       {
-        "id": "a447cabd-21df-4351-a22a-7fd7f59eea6b",
-        "startDate": "2026-10-26",
-        "endDate": "2026-11-01",
+        "id": "5cc9f8cc-3b83-4587-afba-2ee71e44dadd",
+        "startDate": "2028-12-18",
+        "endDate": "2028-12-29",
         "type": "School",
         "name": [
           {
             "language": "EN",
-            "text": "Autumn Holidays"
+            "text": "Christmas Holidays"
           }
         ],
-        "regionalScope": "National",
+        "regionalScope": "Regional",
         "temporalScope": "FullDay",
-        "nationwide": true
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-HH",
+            "shortName": "HH"
+          }
+        ]
       },
+      {
+        "id": "ea3de04f-ad52-40b7-8fc4-e712e0cd7ffc",
+        "startDate": "2028-12-20",
+        "endDate": "2029-01-02",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-SL",
+            "shortName": "SL"
+          }
+        ]
+      },
+      {
+        "id": "1314c1d4-675b-428b-a240-2930c4567973",
+        "startDate": "2028-12-21",
+        "endDate": "2029-01-05",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-SH",
+            "shortName": "SH"
+          }
+        ]
+      },
+      {
+        "id": "3c65fbb9-6a12-4980-83f1-f5c4f7f6b9f0",
+        "startDate": "2028-12-21",
+        "endDate": "2029-01-08",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-RP",
+            "shortName": "RP"
+          }
+        ]
+      },
+      {
+        "id": "53748e1d-7d6c-4ac8-a133-4534de15a8f9",
+        "startDate": "2028-12-21",
+        "endDate": "2029-01-02",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-ST",
+            "shortName": "ST"
+          }
+        ]
+      },
+      {
+        "id": "bd3ff057-e8a8-4bed-8019-a9c50b5c3bca",
+        "startDate": "2028-12-21",
+        "endDate": "2029-01-02",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-MV",
+            "shortName": "MV"
+          }
+        ],
+        "groups": [
+          {
+            "code": "DE-MV-BBS",
+            "shortName": "MV-BBS"
+          }
+        ]
+      },
+      {
+        "id": "be8be6c0-e01f-479a-92df-5e14001ba7bd",
+        "startDate": "2028-12-21",
+        "endDate": "2029-01-05",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-NW",
+            "shortName": "NW"
+          }
+        ]
+      },
+      {
+        "id": "430c58a6-5885-439d-af46-d4f4e7f43010",
+        "startDate": "2028-12-22",
+        "endDate": "2029-01-02",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-BB",
+            "shortName": "BB"
+          }
+        ]
+      },
+      {
+        "id": "979f871c-5356-47b1-8388-df788af98652",
+        "startDate": "2028-12-22",
+        "endDate": "2029-01-02",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-MV",
+            "shortName": "MV"
+          }
+        ],
+        "groups": [
+          {
+            "code": "DE-MV-ABS",
+            "shortName": "MV-ABS"
+          }
+        ]
+      },
+      {
+        "id": "fdb107ff-52b7-4d32-85ad-782903b4cbe0",
+        "startDate": "2028-12-22",
+        "endDate": "2029-01-02",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-BE",
+            "shortName": "BE"
+          }
+        ]
+      },
+      {
+        "id": "74c64bdd-b429-4a63-9988-2143b69a7224",
+        "startDate": "2028-12-23",
+        "endDate": "2029-01-03",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-SN",
+            "shortName": "SN"
+          }
+        ]
+      },
+      {
+        "id": "b58b70b6-8121-4b75-b9d5-aeb71b417a96",
+        "startDate": "2028-12-23",
+        "endDate": "2029-01-05",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-BY",
+            "shortName": "BY"
+          }
+        ]
+      },
+      {
+        "id": "ba8257e5-c040-46ae-b4e9-3fd8bb906853",
+        "startDate": "2028-12-23",
+        "endDate": "2029-01-05",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-TH",
+            "shortName": "TH"
+          }
+        ]
+      },
+      {
+        "id": "bebbba56-2b09-4859-9989-ea685b0b508a",
+        "startDate": "2028-12-23",
+        "endDate": "2029-01-05",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-BW",
+            "shortName": "BW"
+          }
+        ]
+      },
+      {
+        "id": "6f51bf73-7b34-4165-966b-8bb7ab8bf401",
+        "startDate": "2028-12-27",
+        "endDate": "2029-01-06",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-NI",
+            "shortName": "NI"
+          }
+        ]
+      },
+      {
+        "id": "8f6c82a9-6d5e-4e7e-b6e8-03b67a79a360",
+        "startDate": "2028-12-27",
+        "endDate": "2029-01-06",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-HB",
+            "shortName": "HB"
+          }
+        ]
+      },
+      {
+        "id": "fc12bd08-bb49-49dc-b4b6-7f742f91d80d",
+        "startDate": "2028-12-27",
+        "endDate": "2029-01-12",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-HE",
+            "shortName": "HE"
+          }
+        ]
+      }
+    ],
+    "EE": [
       {
         "id": "f54e2857-b57b-438c-b49e-f2ca912115d2",
         "startDate": "2026-12-23",
@@ -167536,83 +168555,6 @@
     ],
     "ES": [],
     "FR": [
-      {
-        "id": "1eab9f70-49bf-47b9-89bd-2f428712b771",
-        "startDate": "2026-10-18",
-        "endDate": "2026-11-01",
-        "type": "School",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Saints Holidays"
-          }
-        ],
-        "regionalScope": "Regional",
-        "temporalScope": "FullDay",
-        "nationwide": false,
-        "subdivisions": [
-          {
-            "code": "FR-IF",
-            "shortName": "IF"
-          },
-          {
-            "code": "FR-BF",
-            "shortName": "BF"
-          },
-          {
-            "code": "FR-NO",
-            "shortName": "NO"
-          },
-          {
-            "code": "FR-OC",
-            "shortName": "OC"
-          },
-          {
-            "code": "FR-PC",
-            "shortName": "PC"
-          },
-          {
-            "code": "FR-GE",
-            "shortName": "GE"
-          },
-          {
-            "code": "FR-ZC",
-            "shortName": "ZC"
-          },
-          {
-            "code": "FR-BT",
-            "shortName": "BT"
-          },
-          {
-            "code": "FR-NA",
-            "shortName": "NA"
-          },
-          {
-            "code": "FR-CV",
-            "shortName": "CV"
-          },
-          {
-            "code": "FR-PL",
-            "shortName": "PL"
-          },
-          {
-            "code": "FR-AR",
-            "shortName": "AR"
-          },
-          {
-            "code": "FR-HF",
-            "shortName": "HF"
-          },
-          {
-            "code": "FR-ZA",
-            "shortName": "ZA"
-          },
-          {
-            "code": "FR-ZB",
-            "shortName": "ZB"
-          }
-        ]
-      },
       {
         "id": "5d81c270-a6b1-4dbd-93b1-78d43c59732b",
         "startDate": "2026-12-20",
@@ -168170,21 +169112,6 @@
     ],
     "LT": [
       {
-        "id": "b3227eec-73a3-4933-9973-f85497550537",
-        "startDate": "2026-11-02",
-        "endDate": "2026-11-08",
-        "type": "School",
-        "name": [
-          {
-            "language": "EN",
-            "text": "Autumn Holidays"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
-      {
         "id": "f19de28c-94f8-4732-b1fd-c75136a96796",
         "startDate": "2026-12-23",
         "endDate": "2027-01-03",
@@ -168273,21 +169200,6 @@
       }
     ],
     "LU": [
-      {
-        "id": "2fc0573c-2b47-4e67-80ff-f04b4a4714fb",
-        "startDate": "2026-10-31",
-        "endDate": "2026-11-08",
-        "type": "School",
-        "name": [
-          {
-            "language": "EN",
-            "text": "All Saints Day Holidays"
-          }
-        ],
-        "regionalScope": "National",
-        "temporalScope": "FullDay",
-        "nationwide": true
-      },
       {
         "id": "7518b09c-10d2-4291-aa01-37d09eb028c7",
         "startDate": "2026-12-19",
@@ -177754,6 +178666,541 @@
             "shortName": "ZU"
           }
         ]
+      },
+      {
+        "id": "54ad5fbe-b781-4992-b120-349a55ac183a",
+        "startDate": "2028-12-23",
+        "endDate": "2029-01-07",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas Holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "NL-GR-PE",
+            "shortName": "GR-PE"
+          },
+          {
+            "code": "NL-OV-SW",
+            "shortName": "OV-SW"
+          },
+          {
+            "code": "NL-OV-ZW",
+            "shortName": "OV-ZW"
+          },
+          {
+            "code": "NL-FR-DF",
+            "shortName": "FR-DF"
+          },
+          {
+            "code": "NL-NH-HU",
+            "shortName": "NH-HU"
+          },
+          {
+            "code": "NL-NH-WO",
+            "shortName": "NH-WO"
+          },
+          {
+            "code": "NL-NH-DW",
+            "shortName": "NH-DW"
+          },
+          {
+            "code": "NL-OV-RI",
+            "shortName": "OV-RI"
+          },
+          {
+            "code": "NL-FL-NO",
+            "shortName": "FL-NO"
+          },
+          {
+            "code": "NL-NH-HI",
+            "shortName": "NH-HI"
+          },
+          {
+            "code": "NL-DR-TY",
+            "shortName": "DR-TY"
+          },
+          {
+            "code": "NL-GR-OL",
+            "shortName": "GR-OL"
+          },
+          {
+            "code": "NL-OV-HN",
+            "shortName": "OV-HN"
+          },
+          {
+            "code": "NL-ZH",
+            "shortName": "ZH"
+          },
+          {
+            "code": "NL-OV-TU",
+            "shortName": "OV-TU"
+          },
+          {
+            "code": "NL-DR-ME",
+            "shortName": "DR-ME"
+          },
+          {
+            "code": "NL-NH-HL",
+            "shortName": "NH-HL"
+          },
+          {
+            "code": "NL-GR-GR",
+            "shortName": "GR-GR"
+          },
+          {
+            "code": "NL-OV-DI",
+            "shortName": "OV-DI"
+          },
+          {
+            "code": "NL-OV-AL",
+            "shortName": "OV-AL"
+          },
+          {
+            "code": "NL-OV-OZ",
+            "shortName": "OV-OZ"
+          },
+          {
+            "code": "NL-GR-WK",
+            "shortName": "GR-WK"
+          },
+          {
+            "code": "NL-OV-TW",
+            "shortName": "OV-TW"
+          },
+          {
+            "code": "NL-GR-MG",
+            "shortName": "GR-MG"
+          },
+          {
+            "code": "NL-OV-HT",
+            "shortName": "OV-HT"
+          },
+          {
+            "code": "NL-DR-AS",
+            "shortName": "DR-AS"
+          },
+          {
+            "code": "NL-NH-LM",
+            "shortName": "NH-LM"
+          },
+          {
+            "code": "NL-UT",
+            "shortName": "UT"
+          },
+          {
+            "code": "NL-NH-LR",
+            "shortName": "NH-LR"
+          },
+          {
+            "code": "NL-DR",
+            "shortName": "DR"
+          },
+          {
+            "code": "NL-NH-OA",
+            "shortName": "NH-OA"
+          },
+          {
+            "code": "NL-NH-PU",
+            "shortName": "NH-PU"
+          },
+          {
+            "code": "NL-OV-LO",
+            "shortName": "OV-LO"
+          },
+          {
+            "code": "NL-GR-WV",
+            "shortName": "GR-WV"
+          },
+          {
+            "code": "NL-OV-DV",
+            "shortName": "OV-DV"
+          },
+          {
+            "code": "NL-FR-AM",
+            "shortName": "FR-AM"
+          },
+          {
+            "code": "NL-FR-SM",
+            "shortName": "FR-SM"
+          },
+          {
+            "code": "NL-NH-AV",
+            "shortName": "NH-AV"
+          },
+          {
+            "code": "NL-OV-WI",
+            "shortName": "OV-WI"
+          },
+          {
+            "code": "NL-DR-WE",
+            "shortName": "DR-WE"
+          },
+          {
+            "code": "NL-DR-AH",
+            "shortName": "DR-AH"
+          },
+          {
+            "code": "NL-GR-ST",
+            "shortName": "GR-ST"
+          },
+          {
+            "code": "NL-FR-HA",
+            "shortName": "FR-HA"
+          },
+          {
+            "code": "NL-OV-HK",
+            "shortName": "OV-HK"
+          },
+          {
+            "code": "NL-OV-HD",
+            "shortName": "OV-HD"
+          },
+          {
+            "code": "NL-NH-HK",
+            "shortName": "NH-HK"
+          },
+          {
+            "code": "NL-NH-HA",
+            "shortName": "NH-HA"
+          },
+          {
+            "code": "NL-OV-EN",
+            "shortName": "OV-EN"
+          },
+          {
+            "code": "NL-NH-UG",
+            "shortName": "NH-UG"
+          },
+          {
+            "code": "NL-NH-DR",
+            "shortName": "NH-DR"
+          },
+          {
+            "code": "NL-GR-VE",
+            "shortName": "GR-VE"
+          },
+          {
+            "code": "NL-FR-HE",
+            "shortName": "FR-HE"
+          },
+          {
+            "code": "NL-FR-AC",
+            "shortName": "FR-AC"
+          },
+          {
+            "code": "NL-FR-VL",
+            "shortName": "FR-VL"
+          },
+          {
+            "code": "NL-DR-EM",
+            "shortName": "DR-EM"
+          },
+          {
+            "code": "NL-FR-TI",
+            "shortName": "FR-TI"
+          },
+          {
+            "code": "NL-NH-WI",
+            "shortName": "NH-WI"
+          },
+          {
+            "code": "NL-NH",
+            "shortName": "NH"
+          },
+          {
+            "code": "NL-OV-HL",
+            "shortName": "OV-HL"
+          },
+          {
+            "code": "NL-NH-DI",
+            "shortName": "NH-DI"
+          },
+          {
+            "code": "NL-NH-CA",
+            "shortName": "NH-CA"
+          },
+          {
+            "code": "NL-GR-EE",
+            "shortName": "GR-EE"
+          },
+          {
+            "code": "NL-OV-RA",
+            "shortName": "OV-RA"
+          },
+          {
+            "code": "NL-GR",
+            "shortName": "GR"
+          },
+          {
+            "code": "NL-GE",
+            "shortName": "GE"
+          },
+          {
+            "code": "NL-NH-VL",
+            "shortName": "NH-VL"
+          },
+          {
+            "code": "NL-FL-LE",
+            "shortName": "FL-LE"
+          },
+          {
+            "code": "NL-FL-UR",
+            "shortName": "FL-UR"
+          },
+          {
+            "code": "NL-OV-DA",
+            "shortName": "OV-DA"
+          },
+          {
+            "code": "NL-NH-BC",
+            "shortName": "NH-BC"
+          },
+          {
+            "code": "NL-NH-ME",
+            "shortName": "NH-ME"
+          },
+          {
+            "code": "NL-OV-KA",
+            "shortName": "OV-KA"
+          },
+          {
+            "code": "NL-UT-EE",
+            "shortName": "UT-EE"
+          },
+          {
+            "code": "NL-OV",
+            "shortName": "OV"
+          },
+          {
+            "code": "NL-FR-SF",
+            "shortName": "FR-SF"
+          },
+          {
+            "code": "NL-OV-ZL",
+            "shortName": "OV-ZL"
+          },
+          {
+            "code": "NL-NH-UH",
+            "shortName": "NH-UH"
+          },
+          {
+            "code": "NL-FR-NF",
+            "shortName": "FR-NF"
+          },
+          {
+            "code": "NL-FR-OP",
+            "shortName": "FR-OP"
+          },
+          {
+            "code": "NL-DR-DW",
+            "shortName": "DR-DW"
+          },
+          {
+            "code": "NL-NH-HS",
+            "shortName": "NH-HS"
+          },
+          {
+            "code": "NL-DR-HO",
+            "shortName": "DR-HO"
+          },
+          {
+            "code": "NL-FR-SC",
+            "shortName": "FR-SC"
+          },
+          {
+            "code": "NL-NH-EN",
+            "shortName": "NH-EN"
+          },
+          {
+            "code": "NL-OV-OT",
+            "shortName": "OV-OT"
+          },
+          {
+            "code": "NL-FR-DA",
+            "shortName": "FR-DA"
+          },
+          {
+            "code": "NL-DR-MD",
+            "shortName": "DR-MD"
+          },
+          {
+            "code": "NL-NH-AA",
+            "shortName": "NH-AA"
+          },
+          {
+            "code": "NL-FR-WA",
+            "shortName": "FR-WA"
+          },
+          {
+            "code": "NL-NH-TE",
+            "shortName": "NH-TE"
+          },
+          {
+            "code": "NL-UT-DV",
+            "shortName": "UT-DV"
+          },
+          {
+            "code": "NL-NH-SB",
+            "shortName": "NH-SB"
+          },
+          {
+            "code": "NL-NH-DH",
+            "shortName": "NH-DH"
+          },
+          {
+            "code": "NL-FL",
+            "shortName": "FL"
+          },
+          {
+            "code": "NL-FL-DR",
+            "shortName": "FL-DR"
+          },
+          {
+            "code": "NL-NH-EV",
+            "shortName": "NH-EV"
+          },
+          {
+            "code": "NL-NH-HT",
+            "shortName": "NH-HT"
+          },
+          {
+            "code": "NL-NH-ZD",
+            "shortName": "NH-ZD"
+          },
+          {
+            "code": "NL-NH-SN",
+            "shortName": "NH-SN"
+          },
+          {
+            "code": "NL-ZH-AK",
+            "shortName": "ZH-AK"
+          },
+          {
+            "code": "NL-DR-CO",
+            "shortName": "DR-CO"
+          },
+          {
+            "code": "NL-FR-OO",
+            "shortName": "FR-OO"
+          },
+          {
+            "code": "NL-FR-LW",
+            "shortName": "FR-LW"
+          },
+          {
+            "code": "NL-FR-TE",
+            "shortName": "FR-TE"
+          },
+          {
+            "code": "NL-DR-BO",
+            "shortName": "DR-BO"
+          },
+          {
+            "code": "NL-NH-BV",
+            "shortName": "NH-BV"
+          },
+          {
+            "code": "NL-NH-OO",
+            "shortName": "NH-OO"
+          },
+          {
+            "code": "NL-NH-HE",
+            "shortName": "NH-HE"
+          },
+          {
+            "code": "NL-NH-WA",
+            "shortName": "NH-WA"
+          },
+          {
+            "code": "NL-FL-AL",
+            "shortName": "FL-AL"
+          },
+          {
+            "code": "NL-GE-HT",
+            "shortName": "GE-HT"
+          },
+          {
+            "code": "NL-GR-HH",
+            "shortName": "GR-HH"
+          },
+          {
+            "code": "NL-DR-NO",
+            "shortName": "DR-NO"
+          },
+          {
+            "code": "NL-NH-ZS",
+            "shortName": "NH-ZS"
+          },
+          {
+            "code": "NL-NH-BL",
+            "shortName": "NH-BL"
+          },
+          {
+            "code": "NL-NH-HO",
+            "shortName": "NH-HO"
+          },
+          {
+            "code": "NL-NH-AD",
+            "shortName": "NH-AD"
+          },
+          {
+            "code": "NL-OV-SH",
+            "shortName": "OV-SH"
+          },
+          {
+            "code": "NL-NH-GO",
+            "shortName": "NH-GO"
+          },
+          {
+            "code": "NL-NH-BG",
+            "shortName": "NH-BG"
+          },
+          {
+            "code": "NL-NH-OP",
+            "shortName": "NH-OP"
+          },
+          {
+            "code": "NL-OV-BO",
+            "shortName": "OV-BO"
+          },
+          {
+            "code": "NL-OV-OM",
+            "shortName": "OV-OM"
+          },
+          {
+            "code": "NL-NH-KO",
+            "shortName": "NH-KO"
+          },
+          {
+            "code": "NL-FR",
+            "shortName": "FR"
+          },
+          {
+            "code": "NL-FR-WE",
+            "shortName": "FR-WE"
+          }
+        ],
+        "groups": [
+          {
+            "code": "NL-MI",
+            "shortName": "MI"
+          },
+          {
+            "code": "NL-NO",
+            "shortName": "NO"
+          },
+          {
+            "code": "NL-ZU",
+            "shortName": "ZU"
+          }
+        ]
       }
     ],
     "PL": [
@@ -178605,5 +180052,5 @@
     "SM": [],
     "VA": []
   },
-  "lastCheckedAt": "2026-11-30"
+  "lastCheckedAt": "2026-12-07"
 }
