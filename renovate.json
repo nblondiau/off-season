@@ -11,19 +11,18 @@
     {
       "matchUpdateTypes": ["major"],
       "automerge": false,
-      "platformAutomerge": false,
       "labels": ["major"]
     },
     {
       "matchUpdateTypes": ["minor"],
       "automerge": true,
-      "platformAutomerge": false,
+      "platformAutomerge": true,
       "labels": ["minor"]
     },
     {
       "matchUpdateTypes": ["patch"],
       "automerge": true,
-      "platformAutomerge": false,
+      "platformAutomerge": true,
       "labels": ["patch"]
     }
   ]
